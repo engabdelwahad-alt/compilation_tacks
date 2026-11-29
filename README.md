@@ -1,15 +1,20 @@
-# Lexical Analyzer in Python
+# Python Lexical Analyzer
 
-Compilation module homework: a lexical analyzer built in two ways.
+A Compiler Design project that implements a lexical analyzer in Python using two different methods:
 
-1. Regular expressions (`re` library)
-2. Finite automata (one file per token type)
+1. **Regular Expressions** (`re` library).
+2. **Finite Automata** (DFA), with a separate file for each token type.
 
-## Run
+## How to Run
 
-    python main.py
+```bash
+python main.py
+```
 
-## Report
+## Documentation
 
-See [docs/Compilation_report.pdf](docs/Compilation_report.pdf) for the
-comparison between the two methods and the execution time results.
+Two PDF documents are available in the `docs/` folder:
+
+- [Compilation Report](docs/Compilation_report.pdf) – Comparison between the two methods and execution time results.
+- [Regular Expressions and Automata](docs/Automata_Regular_Expressions.pdf) – Explanation of the regular expressions, DFA diagrams, and transition tables.
+
